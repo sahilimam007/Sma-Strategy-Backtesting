@@ -89,20 +89,15 @@ Clone the repository:
 ```bash
 git clone https://github.com/sahilimam007/Sma-Strategy-Backtesting.git
 cd Sma-Strategy-Backtesting
-python -m pip install -r requirements.txt
 ```
 
 Install the required dependencies:
 
 ```bash
-pip install pandas numpy matplotlib yfinance
+python -m pip install -r requirements.txt
 ```
 
-Run the backtesting script:
-
-```bash
-python backtest.py
-```
+Open `Sma_backtester.ipynb` in VS Code with the Python and Jupyter extensions installed. Select your Python kernel and run all cells.
 
 ## Current Limitations
 
