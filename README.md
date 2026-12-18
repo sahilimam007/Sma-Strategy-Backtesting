@@ -87,8 +87,9 @@ These generate 15 unique short-term and long-term SMA combinations dynamically, 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sma-strategy-backtesting.git
-cd sma-strategy-backtesting
+git clone https://github.com/sahilimam007/Sma-Strategy-Backtesting.git
+cd Sma-Strategy-Backtesting
+python -m pip install -r requirements.txt
 ```
 
 Install the required dependencies:
